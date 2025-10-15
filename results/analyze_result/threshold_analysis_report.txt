@@ -1,0 +1,128 @@
+硬规则阈值参数分析报告
+==================================================
+
+数据概览:
+  总样本数: 8416
+  大横按样本: 2362
+  普通样本: 6054
+
+特征阈值分析结果:
+------------------------------
+
+index_pip_angle (index_pip_angle_norm):
+  最佳阈值: 125.327
+  最佳准确率: 0.694
+  当前配置: {'clear_barre_threshold': 138.0, 'clear_normal_threshold': 125.0}
+  候选阈值:
+    125.327 (准确率: 0.694)
+    127.252 (准确率: 0.691)
+    127.253 (准确率: 0.691)
+    131.797 (准确率: 0.689)
+    123.444 (准确率: 0.687)
+
+index_straightness_score (index_straightness_score_norm):
+  最佳阈值: 0.780
+  最佳准确率: 0.735
+  当前配置: {'clear_barre_threshold': 0.8, 'clear_normal_threshold': 0.72}
+  候选阈值:
+    0.780 (准确率: 0.735)
+    0.783 (准确率: 0.731)
+    0.767 (准确率: 0.731)
+    0.791 (准确率: 0.726)
+    0.756 (准确率: 0.717)
+
+finger_clustering_score (finger_clustering_score_norm):
+  最佳阈值: 0.952
+  最佳准确率: 0.735
+  当前配置: {'clustering_strong_upper': 0.95, 'clustering_strong_lower': 0.88}
+  候选阈值:
+    0.952 (准确率: 0.735)
+    0.955 (准确率: 0.728)
+    0.955 (准确率: 0.728)
+    0.949 (准确率: 0.727)
+    0.957 (准确率: 0.722)
+
+index_dip_angle (index_dip_angle_norm):
+  最佳阈值: 154.802
+  最佳准确率: 0.748
+  当前配置: {'dip_angle_flip_threshold': 155.0, 'dip_angle_mid_threshold': 148.0}
+  候选阈值:
+    154.802 (准确率: 0.748)
+    154.450 (准确率: 0.747)
+    156.584 (准确率: 0.745)
+    158.362 (准确率: 0.731)
+    152.714 (准确率: 0.731)
+
+index_relative_height (index_relative_height_norm):
+  最佳阈值: -0.020
+  最佳准确率: 0.818
+  当前配置: {'rel_height_flip_threshold': -0.025, 'rel_height_neutral_low': -0.015, 'rel_height_neutral_high': 0.025}
+  候选阈值:
+    -0.020 (准确率: 0.818)
+    -0.018 (准确率: 0.816)
+    -0.021 (准确率: 0.815)
+    -0.022 (准确率: 0.809)
+    -0.016 (准确率: 0.804)
+
+组合策略评估结果:
+------------------------------
+
+optimal_thresholds:
+  准确率: 0.694
+  精确率: 0.463
+  召回率: 0.578
+  F1分数: 0.514
+
+conservative:
+  准确率: 0.663
+  精确率: 0.441
+  召回率: 0.750
+  F1分数: 0.555
+
+aggressive:
+  准确率: 0.693
+  精确率: 0.460
+  召回率: 0.546
+  F1分数: 0.499
+
+current:
+  准确率: 0.682
+  精确率: 0.326
+  召回率: 0.124
+  F1分数: 0.180
+
+推荐的实现代码:
+------------------------------
+# 基于数据分析推荐的硬规则阈值配置
+hard_rule_config = {
+    'use_hard_rules': True,
+    'multi_indicator_fusion': True,
+
+    # 主判定指标配置（基于数据分析优化）
+    'primary_indicators': {
+        'index_pip_angle': {
+            'clear_barre_threshold': 125.3,
+            'clear_normal_threshold': 115.3,
+            'weight': 0.4
+        },
+        'index_straightness_score': {
+            'clear_barre_threshold': 0.78,
+            'clear_normal_threshold': 0.73,
+            'weight': 0.6
+        },
+    },
+
+    # 模糊区间辅助判定配置（可根据需要进一步优化）
+    'ambiguous_resolution': {
+        'clustering_strong_upper': 0.97,
+        'clustering_strong_lower': 0.93,
+        'dip_angle_flip_threshold': 154.8,
+        'dip_angle_mid_threshold': 149.8,
+        'rel_height_flip_threshold': -0.020,
+        'rel_height_neutral_low': -0.030,
+        'rel_height_neutral_high': -0.010,
+    },
+
+    'hard_rule_confidence': 0.90,
+    'ambiguous_confidence': 0.75
+}

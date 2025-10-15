@@ -1,0 +1,49 @@
+✅ MediaPipe加载成功
+[INFO] 使用硬规则增强分类器
+================================================================================
+🎸 吉他和弦识别测试 - MediaPipe版本
+================================================================================
+输入目录: data\testimg
+输出目录: results\test_result\mediapipe_test
+和弦模型: ./results/model_result/guitar_chord_hierarchical_models_mediapipe/hard_rule_enhanced_hierarchical_chord_with_finger_pairs.pth
+关键点提取: MediaPipe（替换HandDGP）
+批处理大小: 4
+================================================================================
+[STAGE 1] 预处理（自动裁剪+224x224）...
+🔍 检查GPU支持...
+✓ CUDA可用: NVIDIA GeForce RTX 4060 Laptop GPU
+⚠ OpenCV CUDA不可用
+✓ MediaPipe GPU支持可能可用
+🚀 GPU加速已启用
+✓ MediaPipe已启用（CPU模式）
+✓ 手部中心检测器初始化完成
+  MediaPipe状态: 已启用
+  GPU模式: 禁用
+✓ 图像预处理器初始化完成
+  输出目录: results\test_result\mediapipe_test\hand_preprocessing_results
+  标准尺寸: 224x224
+  GPU加速: 禁用
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1756065689.293037   62960 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1756065689.307386   66124 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1756065689.409889   56408 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+[INFO] 预处理完成: 146 / 146
+[DONE 1] 预处理完成: 146 张，耗时 31.8s
+
+[STAGE 2] MediaPipe 3D关键点提取（含坐标规整化）...
+[INFO] 使用MediaPipe进行3D关键点提取（替换HandDGP）
+[INFO] 输入样本数: 146
+[INFO] 已创建MediaPipe提取器所需的目录结构: C:\Users\chuanfei\AppData\Local\Temp\tmpgd0th3n0\hand_preprocessing_results
+[INFO] MediaPipe批量提取器初始化成功
+W0000 00:00:1756065721.073523   10744 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1756065721.080031   10744 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[INFO] MediaPipe关键点提取完成: 2 成功 / 144 总数
+[DONE 2] 关键点完成: 144 张，累计耗时 33.3s
+
+[STAGE 3] 特征提取...
+使用规整化关键点数据进行特征提取
+使用规整化关键点数据进行特征提取
+[DONE 3] 特征完成: 2 张，累计耗时 33.3s
+
+[STAGE 4] 分层模型推理...

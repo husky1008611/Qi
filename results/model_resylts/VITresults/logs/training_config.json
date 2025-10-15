@@ -1,0 +1,28 @@
+{
+  "model": "Vision Transformer",
+  "architecture": "ViT-6",
+  "embed_dim": 384,
+  "depth": 12,
+  "num_classes": 7,
+  "chord_names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "num_epochs": 100,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.05,
+  "warmup_epochs": 5,
+  "patience": 20,
+  "batch_size": 32,
+  "train_size": 5890,
+  "val_size": 842,
+  "device": "cuda",
+  "start_time": "2025-08-20T10:02:13.713937",
+  "resume_from": "vit_result/vit_session_20250819_192506/model_checkpoints/best_vit_epoch_99.pth",
+  "start_epoch": 0
+}

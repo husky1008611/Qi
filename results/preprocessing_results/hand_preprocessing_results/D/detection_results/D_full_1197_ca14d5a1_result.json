@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\D\\D_full_1197.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\D\\preprocessed_images\\D_full_1197_ca14d5a1.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    193.33056222824823,
+    307.3021629878453
+  ],
+  "detection_confidence": 0.9253420681712287,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    0,
+    91,
+    389,
+    480
+  ],
+  "transform_matrix": [
+    [
+      0.5758354755784062,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0.5758354755784062,
+      -52.401028277634964
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.40530896186828613,
+  "timestamp": 1755202838.906194,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          193.33056222824823,
+          307.3021629878453
+        ],
+        "confidence": 0.9253420681712287
+      },
+      "skin_color": {
+        "center": [
+          173.80825178409322,
+          114.40950966211902
+        ],
+        "confidence": 0.7128621503255015
+      },
+      "contour": {
+        "center": [
+          349.8676816693273,
+          307.0138854693659
+        ],
+        "confidence": 0.6294993069255183
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "D",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\D\\detection_visualizations\\D_full_1197_ca14d5a1_detection.jpg"
+}

@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\C\\C_full_1112.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\C\\preprocessed_images\\C_full_1112_bee625c2.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    208.94229843502953,
+    303.6054345539638
+  ],
+  "detection_confidence": 0.9099041984398466,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    12,
+    87,
+    405,
+    480
+  ],
+  "transform_matrix": [
+    [
+      0.5699745547073791,
+      0,
+      -6.8396946564885495
+    ],
+    [
+      0,
+      0.5699745547073791,
+      -49.587786259541986
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.17859601974487305,
+  "timestamp": 1755201733.385827,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          208.94229843502953,
+          303.6054345539638
+        ],
+        "confidence": 0.9099041984398466
+      },
+      "skin_color": {
+        "center": [
+          364.2627633168588,
+          207.29941570565623
+        ],
+        "confidence": 0.8
+      },
+      "contour": {
+        "center": [
+          393.64514595463544,
+          351.3717677272638
+        ],
+        "confidence": 0.34330668946595844
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "C",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\C\\detection_visualizations\\C_full_1112_bee625c2_detection.jpg"
+}

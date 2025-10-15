@@ -1,0 +1,188 @@
+2025-08-09 19:01:53,642 - INFO - ============================================================
+2025-08-09 19:01:53,642 - INFO - 🎸 吉他和弦MLP分类器训练开始
+2025-08-09 19:01:53,642 - INFO - ============================================================
+2025-08-09 19:01:53,642 - INFO - 📂 加载数据: angle_results/chord_angle_features_handdgp.csv
+2025-08-09 19:01:53,668 - INFO - 📊 数据形状: (8489, 23)
+2025-08-09 19:01:53,669 - INFO - 🎸 和弦分布:
+2025-08-09 19:01:53,669 - INFO -    A: 1208 个样本
+2025-08-09 19:01:53,669 - INFO -    B: 1193 个样本
+2025-08-09 19:01:53,671 - INFO -    C: 1192 个样本
+2025-08-09 19:01:53,671 - INFO -    D: 1256 个样本
+2025-08-09 19:01:53,671 - INFO -    E: 1242 个样本
+2025-08-09 19:01:53,671 - INFO -    F: 1200 个样本
+2025-08-09 19:01:53,671 - INFO -    G: 1198 个样本
+2025-08-09 19:01:53,672 - INFO - 📐 使用 17 个角度特征:
+2025-08-09 19:01:53,672 - INFO -     1. index_pip
+2025-08-09 19:01:53,672 - INFO -     2. middle_pip
+2025-08-09 19:01:53,672 - INFO -     3. ring_pip
+2025-08-09 19:01:53,672 - INFO -     4. pinky_pip
+2025-08-09 19:01:53,672 - INFO -     5. index_dip
+2025-08-09 19:01:53,672 - INFO -     6. middle_dip
+2025-08-09 19:01:53,672 - INFO -     7. ring_dip
+2025-08-09 19:01:53,672 - INFO -     8. pinky_dip
+2025-08-09 19:01:53,673 - INFO -     9. thumb_cmc
+2025-08-09 19:01:53,673 - INFO -    10. index_mcp
+2025-08-09 19:01:53,673 - INFO -    11. middle_mcp
+2025-08-09 19:01:53,673 - INFO -    12. ring_mcp
+2025-08-09 19:01:53,673 - INFO -    13. pinky_mcp
+2025-08-09 19:01:53,674 - INFO -    14. index_middle_gap
+2025-08-09 19:01:53,674 - INFO -    15. middle_ring_gap
+2025-08-09 19:01:53,674 - INFO -    16. ring_pinky_gap
+2025-08-09 19:01:53,674 - INFO -    17. thumb_index_gap
+2025-08-09 19:01:53,675 - INFO - 🔧 数据预处理...
+2025-08-09 19:01:53,681 - INFO - 📊 数据划分:
+2025-08-09 19:01:53,681 - INFO -    训练集: 6112 样本
+2025-08-09 19:01:53,681 - INFO -    验证集: 1528 样本
+2025-08-09 19:01:53,681 - INFO -    测试集: 849 样本
+2025-08-09 19:01:53,683 - INFO - ✅ 特征标准化完成
+2025-08-09 19:01:53,683 - INFO - ✅ 标签编码: {'A': 0, 'B': 1, 'C': 2, 'D': 3, 'E': 4, 'F': 5, 'G': 6}
+2025-08-09 19:01:53,811 - INFO - 🏗️  模型构建完成:
+2025-08-09 19:01:53,811 - INFO -    架构: [256, 128, 64]
+2025-08-09 19:01:53,811 - INFO -    输入维度: 17
+2025-08-09 19:01:53,811 - INFO -    输出类别: 7
+2025-08-09 19:01:53,812 - INFO -    总参数量: 47,111
+2025-08-09 19:01:53,812 - INFO -    可训练参数: 47,111
+2025-08-09 19:01:53,812 - INFO - 🚀 开始训练...
+2025-08-09 19:01:53,812 - INFO -    训练轮数: 200
+2025-08-09 19:01:53,812 - INFO -    早停耐心: 25
+2025-08-09 19:01:53,812 - INFO -    学习率: 0.001
+2025-08-09 19:01:54,197 - INFO - Epoch [  1/200] | Train Loss: 1.2515 | Train Acc: 55.74% | Val Loss: 0.5849 | Val Acc: 83.44% | LR: 1.00e-03
+2025-08-09 19:01:59,460 - INFO - Epoch [ 20/200] | Train Loss: 0.2321 | Train Acc: 91.95% | Val Loss: 0.1102 | Val Acc: 96.99% | LR: 1.00e-03
+2025-08-09 19:02:05,100 - INFO - Epoch [ 40/200] | Train Loss: 0.1562 | Train Acc: 94.90% | Val Loss: 0.0996 | Val Acc: 97.25% | LR: 1.00e-03
+2025-08-09 19:02:10,795 - INFO - Epoch [ 60/200] | Train Loss: 0.1304 | Train Acc: 95.70% | Val Loss: 0.0792 | Val Acc: 98.23% | LR: 1.00e-03
+2025-08-09 19:02:16,320 - INFO - Epoch [ 80/200] | Train Loss: 0.0950 | Train Acc: 96.92% | Val Loss: 0.0774 | Val Acc: 98.04% | LR: 5.00e-04
+2025-08-09 19:02:21,686 - INFO - 🔄 早停触发，在第 99 轮停止训练
+2025-08-09 19:02:21,686 - INFO - ✅ 训练完成！最佳验证损失: 0.0611
+2025-08-09 19:02:21,686 - INFO - 📊 评估模型性能...
+2025-08-09 19:02:21,704 - INFO - 🎯 测试集准确率: 0.9823 (98.23%)
+2025-08-09 19:02:21,708 - INFO - 📋 详细分类报告:
+2025-08-09 19:02:21,708 - INFO -    A: 精确率=0.960, 召回率=1.000, F1=0.980
+2025-08-09 19:02:21,708 - INFO -    B: 精确率=0.983, 召回率=0.983, F1=0.983
+2025-08-09 19:02:21,708 - INFO -    C: 精确率=0.991, 召回率=0.975, F1=0.983
+2025-08-09 19:02:21,708 - INFO -    D: 精确率=0.984, 召回率=0.984, F1=0.984
+2025-08-09 19:02:21,708 - INFO -    E: 精确率=0.992, 召回率=0.968, F1=0.980
+2025-08-09 19:02:21,709 - INFO -    F: 精确率=0.975, 召回率=0.975, F1=0.975
+2025-08-09 19:02:21,709 - INFO -    G: 精确率=0.992, 召回率=0.992, F1=0.992
+2025-08-09 19:02:21,709 - INFO - 🔍 分析特征重要性...
+2025-08-09 19:02:21,713 - INFO - 📊 特征重要性排序:
+2025-08-09 19:02:21,713 - INFO -     1. middle_dip        : 0.1288
+2025-08-09 19:02:21,713 - INFO -     2. ring_mcp          : 0.1252
+2025-08-09 19:02:21,713 - INFO -     3. middle_pip        : 0.1209
+2025-08-09 19:02:21,713 - INFO -     4. index_dip         : 0.1197
+2025-08-09 19:02:21,714 - INFO -     5. index_pip         : 0.1190
+2025-08-09 19:02:21,714 - INFO -     6. middle_mcp        : 0.1181
+2025-08-09 19:02:21,714 - INFO -     7. ring_dip          : 0.1143
+2025-08-09 19:02:21,714 - INFO -     8. ring_pip          : 0.1142
+2025-08-09 19:02:21,714 - INFO -     9. index_mcp         : 0.1134
+2025-08-09 19:02:21,714 - INFO -    10. pinky_mcp         : 0.1124
+2025-08-09 19:02:21,714 - INFO -    11. pinky_pip         : 0.1107
+2025-08-09 19:02:21,715 - INFO -    12. thumb_index_gap   : 0.1030
+2025-08-09 19:02:21,715 - INFO -    13. pinky_dip         : 0.1001
+2025-08-09 19:02:21,715 - INFO -    14. index_middle_gap  : 0.0997
+2025-08-09 19:02:21,715 - INFO -    15. ring_pinky_gap    : 0.0841
+2025-08-09 19:02:21,715 - INFO -    16. middle_ring_gap   : 0.0766
+2025-08-09 19:02:21,715 - INFO -    17. thumb_cmc         : 0.0763
+2025-08-09 19:02:21,719 - INFO - 💾 完整模型已保存: trained_models\chord_mlp_final.pth
+2025-08-09 19:02:21,722 - INFO - 📄 模型信息已保存: trained_models\chord_mlp_final_info.json
+2025-08-09 19:02:21,722 - INFO - ✅ 中文字体设置成功: SimHei
+2025-08-09 19:02:21,979 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:21,979 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:21,995 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:21,995 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:21,995 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:21,995 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,002 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,002 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,003 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,004 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,005 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,005 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,006 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,007 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,008 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,009 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,010 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,010 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,011 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,011 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,075 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,075 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,075 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,075 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,075 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,075 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,075 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,075 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,075 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,089 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,091 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,091 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,092 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,093 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,094 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,094 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,095 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,095 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,098 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,098 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,232 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,232 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,234 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,235 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,236 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,236 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,238 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,238 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,240 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,240 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,242 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,242 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,244 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,244 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,244 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,244 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,247 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,247 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,248 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,248 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,643 - INFO - 📈 训练结果图（中文版）已保存: trained_models\training_results_chinese.png
+2025-08-09 19:02:22,700 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,700 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,703 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,703 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,705 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,705 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,706 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,706 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,707 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,709 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,710 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,710 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,711 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,711 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,711 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,711 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,714 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,715 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,715 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,715 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,843 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,844 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,846 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,846 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,847 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,847 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,849 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,849 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,850 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,851 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,852 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,852 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,854 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,854 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,856 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,856 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,858 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,858 - INFO - Substituting symbol − from STIXGeneral
+2025-08-09 19:02:22,858 - WARNING - Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+2025-08-09 19:02:22,859 - INFO - Substituting symbol − from STIXGeneral

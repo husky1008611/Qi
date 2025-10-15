@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\C\\C_full_0500.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\C\\preprocessed_images\\C_full_0500_35f7575f.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    189.41752615429107,
+    370.97272055489674
+  ],
+  "detection_confidence": 0.9371674096592886,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    26,
+    154,
+    352,
+    480
+  ],
+  "transform_matrix": [
+    [
+      0.6871165644171779,
+      0,
+      -17.865030674846626
+    ],
+    [
+      0,
+      0.6871165644171779,
+      -105.8159509202454
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.181898832321167,
+  "timestamp": 1755201622.99256,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          189.41752615429107,
+          370.97272055489674
+        ],
+        "confidence": 0.9371674096592886
+      },
+      "skin_color": {
+        "center": [
+          66.25556662667508,
+          148.62068988890468
+        ],
+        "confidence": 0.5477058882782415
+      },
+      "contour": {
+        "center": [
+          296.2219839952457,
+          307.95418869625803
+        ],
+        "confidence": 0.6426779001035435
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "C",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\C\\detection_visualizations\\C_full_0500_35f7575f_detection.jpg"
+}

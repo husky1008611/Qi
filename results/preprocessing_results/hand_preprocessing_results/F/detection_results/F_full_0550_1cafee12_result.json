@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\F\\F_full_0550.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\F\\preprocessed_images\\F_full_0550_1cafee12.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    169.23498744056337,
+    196.64033685411727
+  ],
+  "detection_confidence": 0.9527557882292842,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    0,
+    4,
+    385,
+    389
+  ],
+  "transform_matrix": [
+    [
+      0.5818181818181818,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0.5818181818181818,
+      -2.327272727272727
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.17014622688293457,
+  "timestamp": 1755202082.5690875,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          169.23498744056337,
+          196.64033685411727
+        ],
+        "confidence": 0.9527557882292842
+      },
+      "skin_color": {
+        "center": [
+          62.30711928870082,
+          273.6129414135308
+        ],
+        "confidence": 0.6135945820515987
+      },
+      "contour": {
+        "center": [
+          305.90421960395963,
+          252.9148201913807
+        ],
+        "confidence": 0.4447116023156196
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "F",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\F\\detection_visualizations\\F_full_0550_1cafee12_detection.jpg"
+}

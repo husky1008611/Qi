@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\G\\G_full_0533.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\G\\preprocessed_images\\G_full_0533_d6240afb.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    159.71256074451264,
+    288.0146796362741
+  ],
+  "detection_confidence": 0.9223095490594011,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    0,
+    101,
+    375,
+    476
+  ],
+  "transform_matrix": [
+    [
+      0.5973333333333334,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0.5973333333333334,
+      -60.33066666666667
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.19567322731018066,
+  "timestamp": 1755202317.845948,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          159.71256074451264,
+          288.0146796362741
+        ],
+        "confidence": 0.9223095490594011
+      },
+      "skin_color": {
+        "center": [
+          70.14173721340387,
+          124.64487654320988
+        ],
+        "confidence": 0.4517717058623799
+      },
+      "contour": {
+        "center": [
+          299.7766179055702,
+          283.55121205785247
+        ],
+        "confidence": 0.6377583502955906
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "G",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\G\\detection_visualizations\\G_full_0533_d6240afb_detection.jpg"
+}

@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\C\\C_full_0420.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\C\\preprocessed_images\\C_full_0420_bee8976a.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    198.65963345482237,
+    325.80460139683316
+  ],
+  "detection_confidence": 0.9256820741548911,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    13,
+    109,
+    384,
+    480
+  ],
+  "transform_matrix": [
+    [
+      0.6037735849056604,
+      0,
+      -7.849056603773585
+    ],
+    [
+      0,
+      0.6037735849056604,
+      -65.81132075471697
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.17551350593566895,
+  "timestamp": 1755201608.7123632,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          198.65963345482237,
+          325.80460139683316
+        ],
+        "confidence": 0.9256820741548911
+      },
+      "skin_color": {
+        "center": [
+          396.0658918918919,
+          113.90186486486486
+        ],
+        "confidence": 0.3617541661465443
+      },
+      "contour": {
+        "center": [
+          290.6697909951481,
+          279.3550820525
+        ],
+        "confidence": 0.5832921359062758
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "C",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\C\\detection_visualizations\\C_full_0420_bee8976a_detection.jpg"
+}

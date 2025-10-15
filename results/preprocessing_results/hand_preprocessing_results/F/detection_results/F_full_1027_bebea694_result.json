@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\F\\F_full_1027.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\F\\preprocessed_images\\F_full_1027_bebea694.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    168.09255100431898,
+    265.35853930882047
+  ],
+  "detection_confidence": 0.9255369306904029,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    0,
+    73,
+    384,
+    457
+  ],
+  "transform_matrix": [
+    [
+      0.5833333333333334,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0.5833333333333334,
+      -42.583333333333336
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.17377042770385742,
+  "timestamp": 1755202179.2451518,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          168.09255100431898,
+          265.35853930882047
+        ],
+        "confidence": 0.9255369306904029
+      },
+      "skin_color": {
+        "center": [
+          247.4757162029889,
+          189.88283635556363
+        ],
+        "confidence": 0.8
+      },
+      "contour": {
+        "center": [
+          367.26897552058495,
+          281.52632066973985
+        ],
+        "confidence": 0.2625341681297657
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "F",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\F\\detection_visualizations\\F_full_1027_bebea694_detection.jpg"
+}

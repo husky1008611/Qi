@@ -1,0 +1,70 @@
+{
+  "model_config": {
+    "input_dim": 17,
+    "num_classes": 7,
+    "hidden_dims": [
+      256,
+      128,
+      64
+    ],
+    "dropout_rate": 0.3
+  },
+  "train_config": {
+    "epochs": 200,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 25,
+    "val_split": 0.2,
+    "test_split": 0.1
+  },
+  "feature_names": [
+    "index_pip",
+    "middle_pip",
+    "ring_pip",
+    "pinky_pip",
+    "index_dip",
+    "middle_dip",
+    "ring_dip",
+    "pinky_dip",
+    "thumb_cmc",
+    "index_mcp",
+    "middle_mcp",
+    "ring_mcp",
+    "pinky_mcp",
+    "index_middle_gap",
+    "middle_ring_gap",
+    "ring_pinky_gap",
+    "thumb_index_gap"
+  ],
+  "feature_importance": {
+    "index_pip": 0.11896051466464996,
+    "middle_pip": 0.12087757140398026,
+    "ring_pip": 0.11421471834182739,
+    "pinky_pip": 0.11065321415662766,
+    "index_dip": 0.11965341866016388,
+    "middle_dip": 0.1288459748029709,
+    "ring_dip": 0.11431393772363663,
+    "pinky_dip": 0.10012048482894897,
+    "thumb_cmc": 0.07628841698169708,
+    "index_mcp": 0.1134447231888771,
+    "middle_mcp": 0.11811583489179611,
+    "ring_mcp": 0.1252066195011139,
+    "pinky_mcp": 0.11239863932132721,
+    "index_middle_gap": 0.09971999377012253,
+    "middle_ring_gap": 0.07657093554735184,
+    "ring_pinky_gap": 0.08414068073034286,
+    "thumb_index_gap": 0.10304299741983414
+  },
+  "class_names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "final_accuracy": 98.69109947643979,
+  "timestamp": "2025-08-09T20:41:44.234599"
+}

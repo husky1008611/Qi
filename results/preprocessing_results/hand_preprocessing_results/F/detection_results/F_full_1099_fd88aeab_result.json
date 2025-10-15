@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\F\\F_full_1099.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\F\\preprocessed_images\\F_full_1099_fd88aeab.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    193.84170532226562,
+    272.7184452329363
+  ],
+  "detection_confidence": 0.9253327882918231,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    0,
+    68,
+    409,
+    477
+  ],
+  "transform_matrix": [
+    [
+      0.5476772616136919,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0.5476772616136919,
+      -37.24205378973105
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.20588183403015137,
+  "timestamp": 1755202193.6653621,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          193.84170532226562,
+          272.7184452329363
+        ],
+        "confidence": 0.9253327882918231
+      },
+      "skin_color": {
+        "center": [
+          327.77126419753085,
+          154.9539308641975
+        ],
+        "confidence": 0.5752706346942662
+      },
+      "contour": {
+        "center": [
+          385.78768060483776,
+          289.3282079825599
+        ],
+        "confidence": 0.29411642743524646
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "F",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\F\\detection_visualizations\\F_full_1099_fd88aeab_detection.jpg"
+}

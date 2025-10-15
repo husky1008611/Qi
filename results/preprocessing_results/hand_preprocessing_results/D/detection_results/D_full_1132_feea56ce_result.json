@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "original_image_path": "data\\dataset\\D\\D_full_1132.jpg",
+  "preprocessed_image_path": "hand_preprocessing_results\\D\\preprocessed_images\\D_full_1132_feea56ce.jpg",
+  "original_image_size": [
+    640,
+    480
+  ],
+  "preprocessed_image_size": [
+    224,
+    224
+  ],
+  "hand_center_detected": [
+    192.7612881433396,
+    306.95419992719377
+  ],
+  "detection_confidence": 0.9518226427338377,
+  "detection_method": "mediapipe",
+  "crop_region": [
+    0,
+    90,
+    390,
+    480
+  ],
+  "transform_matrix": [
+    [
+      0.5743589743589743,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0.5743589743589743,
+      -51.692307692307686
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "processing_time": 0.37134838104248047,
+  "timestamp": 1755202812.9065871,
+  "detection_debug_info": {
+    "methods_tried": [
+      "mediapipe",
+      "skin_color",
+      "contour"
+    ],
+    "method_results": {
+      "mediapipe": {
+        "center": [
+          192.7612881433396,
+          306.95419992719377
+        ],
+        "confidence": 0.9518226427338377
+      },
+      "skin_color": {
+        "center": [
+          204.97251373087485,
+          112.91746763436642
+        ],
+        "confidence": 0.3655539995556045
+      },
+      "contour": {
+        "center": [
+          335.174465002148,
+          300.6738497273131
+        ],
+        "confidence": 0.46273808743829514
+      }
+    },
+    "final_method": "mediapipe",
+    "image_size": [
+      640,
+      480
+    ],
+    "gpu_used": true
+  },
+  "folder_name": "D",
+  "gpu_used": true,
+  "visualization_path": "hand_preprocessing_results\\D\\detection_visualizations\\D_full_1132_feea56ce_detection.jpg"
+}
